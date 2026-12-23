@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, interactive-widget=resizes-content">
-    <title>FAIZA JAYA BROILER</title>
+    <title>FAIHA JAYA BROILER</title>
     <link rel="manifest" id="manifestLink">
     <meta name="theme-color" content="#1a7f37">
     <meta name="mobile-web-app-capable" content="yes">
@@ -84,7 +84,7 @@ tr.hari-aktif td{background:#E8F5E9 !important;font-weight:800}
 </style>
   </head>
   <body>
-    <h1>🐔 FAIZA JAYA BROILER</h1>
+    <h1>🐔 FAIHA JAYA BROILER</h1>
     <div id="installBar">📱 Install jadi Aplikasi? <button onclick="installPWA()">Install Sekarang</button>
   </div>
   <div id="saveInfo" class="save-info">✅ Tersimpan otomatis</div>
@@ -208,7 +208,7 @@ tr.hari-aktif td{background:#E8F5E9 !important;font-weight:800}
   <div id="areaGambar">
     <div class="g-head">
       <h2>
-        <span style="font-size:32px">🐔</span> FAIZA JAYA BROILER</h2>
+        <span style="font-size:32px">🐔</span> FAIHA JAYA BROILER</h2>
         <p id="gTgl">-</p>
       </div>
       <div class="g-info">
@@ -304,7 +304,7 @@ tr.hari-aktif td{background:#E8F5E9 !important;font-weight:800}
 </div>
 </div>
 <script>
-const manifest={name:"FAIZA JAYA BROILER",short_name:"FAIZA JAYA BROILER",start_url:".",display:"standalone",background_color:"#ffffff",theme_color:"#1a7f37",icons:[{src:"https://cdn-icons-png.flaticon.com/512/3076/3076988.png",sizes:"512x512",type:"image/png",purpose:"any"}]};
+const manifest={name:"FAIHA JAYA BROILER",short_name:"FAIZA JAYA BROILER",start_url:".",display:"standalone",background_color:"#ffffff",theme_color:"#1a7f37",icons:[{src:"https://cdn-icons-png.flaticon.com/512/3076/3076988.png",sizes:"512x512",type:"image/png",purpose:"any"}]};
 document.getElementById('manifestLink').href=URL.createObjectURL(new Blob([JSON.stringify(manifest)],{type:'application/json'}));
 let deferredPrompt=null;
 window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();deferredPrompt=e;document.getElementById('installBar').style.display='block';});
@@ -533,7 +533,7 @@ function downloadGambar(){
   html2canvas(document.getElementById('areaGambar'),{scale:2,useCORS:true}).then(canvas=>{
     if(h1) h1.style.display=d1; if(h2) h2.style.display=d2;
     sampah.forEach(b=>b.style.display=''); emoji.forEach(b=>b.style.display='');
-    let a=document.createElement('a'); a.download='FAIZA-JAYA-BROILER-'+aktif+'.png'; a.href=canvas.toDataURL('image/png'); a.click();
+    let a=document.createElement('a'); a.download='FAIHA-JAYA-BROILER-'+aktif+'.png'; a.href=canvas.toDataURL('image/png'); a.click();
   }).catch(()=>{
     if(h1) h1.style.display=d1; if(h2) h2.style.display=d2;
     sampah.forEach(b=>b.style.display=''); emoji.forEach(b=>b.style.display='');
